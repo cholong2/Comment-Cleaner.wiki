@@ -6,22 +6,22 @@ Filter abusive and advertising comments and provide an analytical indicator for 
 
 
 ***
-* Target
+# * Target
 
-Creator, Viewer
+  Creator, Viewer
 
-* Expectation Effectiveness 
-A clean YouTube environment can be created by custom filtering of slang and advertising comments. 
-Therefore, if you have felt uncomfortable with malicious comments before, you can use YouTube more pleasantly when you use our application.
+# * Expectation Effectiveness 
 
-Solving YouTubers' Content Concerns
-▶ Create Subscriber-Customized Content
+  A clean YouTube environment can be created by custom filtering of slang and advertising comments. 
+  Therefore, if you have felt uncomfortable with malicious comments before, you can use YouTube more pleasantly when you use our application.
 
-* Data
-- Korean Hate Speech Dataset
-- Single Conversation Dataset with Korean Sentiment Information
+  Solving YouTubers' Content Concerns --> Create Subscriber-Customized Content
 
-* Reference 
+# * Data
+  Korean Hate Speech Dataset
+  Single Conversation Dataset with Korean Sentiment Information
+
+# * Reference 
 1. 박제윤, 양기수, 박예원, 이문기, 이상원, 임수연, 조재훈, 임희석. 2020. 다중클래스 한국어 감성분석에서 클래스 불균형과 손실 스파이크 문제 해결을 위한 기법. 한국정보처리학회 학술대회논문집, 27(2): 507-511
 2. 김택현 ( Taek-hyun Kim ) , 조단비 ( Dan-bi Cho ) , 이현영 ( Hyun-young Lee ) , 원혜진 ( Hye-jin Won ) , 강승식 ( Seung-shik Kang ). 2020. BERT 언어 모델을 이용한 감정 분석 시스템. 한국정보처리학회 학술대회논문집, 27(2): 975-977
 3. 한재호, 김우정, 한경식. (2018). 인터넷 뉴스 댓글 기반의 다중 감정 분석 모델 개발 및 적용. 한국HCI학회 학술대회, 893-897.
