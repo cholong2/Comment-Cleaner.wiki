@@ -6,7 +6,8 @@ Filter abusive and advertising comments and provide an analytical indicator for 
 
 
 ***
-* Target> 
+* Target
+
 Creator, Viewer
 
 * Expectation Effectiveness 
