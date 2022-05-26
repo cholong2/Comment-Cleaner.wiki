@@ -7,8 +7,7 @@ Filter abusive and advertising comments and provide an analytical indicator for 
 ***
 ## * Motivation
 
-Serious malicious comments in modern society
-New word surge
+Serious malicious comments in modern society, New word surge
 
 ***
 ## * Target
