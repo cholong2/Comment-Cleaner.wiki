@@ -4,6 +4,11 @@ The main function of our application is filtering and analyzing emotions comment
 
 Filter abusive and advertising comments and provide an analytical indicator for creators through six classes of emotion analysis.
 
+***
+## * Motivation
+
+Serious malicious comments in modern society
+New word surge
 
 ***
 ## * Target
