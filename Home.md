@@ -23,11 +23,12 @@ New word surge
   Solving YouTubers' Content Concerns --> Create Subscriber-Customized Content
 
 ## * Data
-  Korean Hate Speech Dataset
+  Korean Hate Speech Dataset <br>
 https://github.com/kocohub/korean-hate-speech
 
 <br>
   Single Conversation Dataset with Korean Sentiment Information
+<br>
 
 ## * Architecture
 <img width="649" alt="스크린샷 2021-12-14 오후 7 11 28" src="https://user-images.githubusercontent.com/73945188/145979498-79ff25f9-04c2-466b-a79c-c368bbce440b.png">
