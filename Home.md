@@ -7,7 +7,8 @@ Filter abusive and advertising comments and provide an analytical indicator for 
 ***
 ## * Motivation
 
-Serious malicious comments in modern society, New word surge
+Serious malicious comments in modern society <br>
+New word surge
 
 ***
 ## * Target
@@ -23,6 +24,8 @@ Serious malicious comments in modern society, New word surge
 
 ## * Data
   Korean Hate Speech Dataset
+https://github.com/kocohub/korean-hate-speech
+
 <br>
   Single Conversation Dataset with Korean Sentiment Information
 
