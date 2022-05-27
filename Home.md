@@ -1,28 +1,28 @@
-### Welcome to the Comment-Cleaner wiki!
+### 👋 Welcome to the Comment-Cleaner wiki! 😄
 
-The main function of our application is filtering and analyzing emotions comments.
+✅ The main function of our application is filtering and analyzing emotions comments.
 
 Filter abusive and advertising comments and provide an analytical indicator for creators through six classes of emotion analysis.
 
 ***
-## * Motivation
+## 💡 Motivation
 
 Serious malicious comments in modern society <br>
 New word surge
 
 ***
-## * Target
+## 🎯 Target
 
   Creator, Viewer
 
-## * Expectation Effectiveness 
+## 🌟 Expectation Effectiveness 
 
   A clean YouTube environment can be created by custom filtering of slang and advertising comments. 
   Therefore, if you have felt uncomfortable with malicious comments before, you can use YouTube more pleasantly when you use our application.
 
   Solving YouTubers' Content Concerns --> Create Subscriber-Customized Content
 
-## * Data
+## 📚 Data
   Korean Hate Speech Dataset <br>
 https://github.com/kocohub/korean-hate-speech
 
@@ -30,7 +30,7 @@ https://github.com/kocohub/korean-hate-speech
   Single Conversation Dataset with Korean Sentiment Information
 <br>
 
-## * Architecture
+## 🧩 Architecture
 <img width="649" alt="스크린샷 2021-12-14 오후 7 11 28" src="https://user-images.githubusercontent.com/73945188/145979498-79ff25f9-04c2-466b-a79c-c368bbce440b.png">
 
 <br>
@@ -47,7 +47,7 @@ https://github.com/kocohub/korean-hate-speech
 
 <br>
 
-## * Technology
+## ⚒ Technology
 * Hate Comments Detection : FastText + LSTM
 
 * Opinion Mining : KoBERT
@@ -57,7 +57,7 @@ https://github.com/kocohub/korean-hate-speech
 
 <br>
 
-## * Implementation of Django Web Page 
+## 🖥 Implementation of Django Web Page 
 * Hate Comments Detection 
 ![image](https://user-images.githubusercontent.com/73945188/145980019-94c1cb98-9d8b-4097-b172-eee7847ec44f.png)
 ![image](https://user-images.githubusercontent.com/73945188/145980039-fa390a29-42dd-4b6c-9fd8-8a4b6dd26fae.png)
@@ -79,7 +79,7 @@ Adding Newly coined words
 Sentence filtering
 ![image](https://user-images.githubusercontent.com/73945188/145981879-a62cd664-5719-438d-ae22-0c1c6ae050c3.png)
 
-## * Reference 
+## ✔️ Reference 
 1. 박제윤, 양기수, 박예원, 이문기, 이상원, 임수연, 조재훈, 임희석. 2020. 다중클래스 한국어 감성분석에서 클래스 불균형과 손실 스파이크 문제 해결을 위한 기법. 한국정보처리학회 학술대회논문집, 27(2): 507-511
 2. 김택현 ( Taek-hyun Kim ) , 조단비 ( Dan-bi Cho ) , 이현영 ( Hyun-young Lee ) , 원혜진 ( Hye-jin Won ) , 강승식 ( Seung-shik Kang ). 2020. BERT 언어 모델을 이용한 감정 분석 시스템. 한국정보처리학회 학술대회논문집, 27(2): 975-977
 3. 한재호, 김우정, 한경식. (2018). 인터넷 뉴스 댓글 기반의 다중 감정 분석 모델 개발 및 적용. 한국HCI학회 학술대회, 893-897.
