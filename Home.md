@@ -7,8 +7,8 @@ Filter abusive and advertising comments and provide an analytical indicator for 
 ***
 ## 🎞 Demo video
 
-https://www.youtube.com/watch?v=Po8zf6jZySU 
-
+[Demo Video](https://www.youtube.com/watch?v=Po8zf6jZySU)
+ 
 ***
 ## 💡 Motivation
 
