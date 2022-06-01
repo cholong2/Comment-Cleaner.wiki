@@ -88,4 +88,5 @@ Sentence filtering
 6. 감정을 분석하다-네이버 감정 분석 AI
 7. 클린봇 2.0: 문맥을 이해하는 악성 댓글(단문) 탐지 AI - 네이버 클린봇 
 
+## [졸업작품3.pptx](https://github.com/cholong2/Comment-Cleaner/files/8814196/3.3.pptx)
 
