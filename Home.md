@@ -5,7 +5,7 @@
 Filter abusive and advertising comments and provide an analytical indicator for creators through six classes of emotion analysis.
 
 ***
-## 🎞 Demo video
+## 🎞 Demo Video
 
 [Demo Video](https://www.youtube.com/watch?v=Po8zf6jZySU)
  
