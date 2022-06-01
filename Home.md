@@ -24,8 +24,8 @@ New word surge
 
 ## 📚 Data
   Korean Hate Speech Dataset <br>
-https://github.com/kocohub/korean-hate-speech
-Korean UnSmile Dataset <br>
+https://github.com/kocohub/korean-hate-speech<br>
+  Korean UnSmile Dataset <br>
 https://github.com/smilegate-ai/korean_unsmile_dataset
 <br>
   Single Conversation Dataset with Korean Sentiment Information
