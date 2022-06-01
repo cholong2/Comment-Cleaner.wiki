@@ -5,6 +5,11 @@
 Filter abusive and advertising comments and provide an analytical indicator for creators through six classes of emotion analysis.
 
 ***
+## 🎞 Demo video
+
+https://www.youtube.com/watch?v=Po8zf6jZySU 
+
+***
 ## 💡 Motivation
 
 Serious malicious comments in modern society <br>
@@ -88,5 +93,5 @@ Sentence filtering
 7. 클린봇 2.0: 문맥을 이해하는 악성 댓글(단문) 탐지 AI - 네이버 클린봇 
 
 ***
-## 📋[Documentation](https://github.com/cholong2/Comment-Cleaner/files/8814247/3._PPT.pdf)
+## 📋 [Documentation](https://github.com/cholong2/Comment-Cleaner/files/8814247/3._PPT.pdf)
 
