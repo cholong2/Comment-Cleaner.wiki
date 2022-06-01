@@ -23,10 +23,8 @@ New word surge
   Solving YouTubers' Content Concerns --> Create Subscriber-Customized Content
 
 ## 📚 Data
-  Korean Hate Speech Dataset <br>
-https://github.com/kocohub/korean-hate-speech<br>
-  Korean UnSmile Dataset <br>
-https://github.com/smilegate-ai/korean_unsmile_dataset
+  Korean Hate Speech Dataset https://github.com/kocohub/korean-hate-speech<br>
+  Korean UnSmile Dataset https://github.com/smilegate-ai/korean_unsmile_dataset
 <br>
   Single Conversation Dataset with Korean Sentiment Information
 <br>
